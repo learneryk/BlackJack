@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("https://media.istockphoto.com/id/1206505233/vector/poker-table-background-in-green-color.jpg?s=612x612&w=0&k=20&c=1-WRVj64dMfBuLFHjm08rCi3jsEa-7NGZwOhxBlyUdY=");
+    background-size: cover;
+    text-align: center;
+    font-family: "Rye", serif;
+}
+
+
+.container {
+    margin-top: 200px;
+}
+
+.heading {
+    color: rgba(218, 165, 32, 0.904);
+}
+
+.white {
+    color: white;
+}
+
+.quest {
+    font-size: xx-large;
+    font-style: italic;
+    text-shadow: 2px 2px 18px goldenrod;
+}
+
+.res {
+    font-size: 24px;
+}
+
+.button {
+    width: 200px;
+    color: white;
+    font-family: "Rye", serif;
+    border: 2px solid rgb(2, 106, 2);
+    border-radius: 40px;
+    padding: 2px 30px;
+    background: goldenrod;
+    font-size: x-large;
+    text-shadow: 2px 2px 8px black;
+}
+
+.button:hover{
+    background: rgb(142, 106, 18);
+}
